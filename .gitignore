@@ -1,0 +1,9 @@
+*.exe
+*.com
+
+!Emu8086.exe
+
+*.~asm
+*.debug
+*.list
+*.symbol
